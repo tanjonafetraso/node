@@ -1,4 +1,6 @@
 1-https://nodejs.org/fr/download
+1-https://code.visualstudio.com/---------------------------------|Telecharger le Visual Studio Code
+2-https://wampserver.aviatechno.net/-----------------------------|Telecharger le Wampserver
 2-node -v
 3-npm -v
 4-Set-ExecutionPolicy RemoteSigned -Scope CurrentUser ------------------|-------------Set-ExecutionPolicy Bypass -Scope Process
