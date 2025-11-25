@@ -1,0 +1,24 @@
+1 Créer le projet NestJS
+
+npm i -g @nestjs/cli
+nest new projetapi
+cd projetapi
+
+2-Installer les dépendances
+
+npm install --save @nestjs/typeorm typeorm mysql2
+npm install --save @nestjs/passport passport passport-jwt
+npm install --save-dev @types/passport-jwt
+npm install --save @nestjs/jwt bcrypt
+npm install --save helmet cookie-parser
+npm install --save @nestjs/config
+npm install class-validator class-transformer
+npm install --save @nestjs/swagger swagger-ui-express
+
+
+
+
+3-Creer module
+nest g module auth
+nest g controller auth
+nest g service auth
